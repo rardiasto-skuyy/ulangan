@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biodata Rivanza Putra Ardiasto</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            color: #333;
+        }
+        nav {
+            background-color: #28a745;
+            color: white;
+            padding: 15px 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            padding: 10px 15px;
+            display: inline-block;
+            transition: background-color 0.3s;
+        }
+        nav a:hover {
+            background-color: #218838;
+            border-radius: 4px;
+        }
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+            padding: 10px;
+        }
+        .hamburger div {
+            width: 25px;
+            height: 3px;
+            background-color: white;
+            margin: 3px 0;
+            transition: 0.3s;
+        }
+        .nav-links {
+            display: flex;
+            justify-content: center;
+        }
+        .nav-links.active {
+            display: flex;
+            flex-direction: column;
+            position: absolute;
+            top: 60px;
+            left: 0;
+            width: 100%;
+            background-color: #28a745;
+            padding: 20px 0;
+        }
+        .nav-links.active a {
+            margin: 10px 0;
+            text-align: center;
+        }
+        .hero {
+            background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+            color: white;
+            text-align: center;
+            padding: 150px 20px 100px;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .hero h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+        }
+        .hero p {
+            font-size: 1.2em;
+            margin-bottom: 30px;
+        }
+        .hero img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            border: 5px solid white;
+            margin-bottom: 20px;
+        }
+        section {
+            padding: 80px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .portfolio, .services, .contact {
+            background-color: #fff;
+            margin-bottom: 40px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            padding: 40px;
+        }
+        h2 {
+            color: #28a745;
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2.5em;
+        }
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+        ul li {
+            background: #f8f9fa;
+            margin: 10px 0;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 5px solid #28a745;
+        }
+        .contact a {
+            color: #28a745;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.2em;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #28a745;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="hamburger">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#portfolio">Portofolio</a>
+            <a href="#services">Layanan</a>
+            <a href="#contact">Kontak</a>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <h1>Biodata Rivanza Putra Ardiasto</h1>
+        <p>Jurusan Teknik Komputer dan Jaringan (TKJ)</p>
+        <img src="img/fotodepan.jpeg" alt="Foto Rivanza Putra Ardiasto">
+        <p>Selamat datang di halaman biodata saya. Saya Rivanza Putra Ardiasto, mahasiswa jurusan TKJ.</p>
+    </section>
+
+    <section id="portfolio" class="portfolio">
+        <h2>Portofolio</h2>
+        <p>Berikut adalah beberapa proyek dan pengalaman saya di bidang Teknik Komputer dan Jaringan:</p>
+        <ul>
+            <li>Proyek jaringan komputer untuk sekolah</li>
+            <li>Instalasi sistem operasi dan perangkat lunak</li>
+            <li>Pemeliharaan hardware dan troubleshooting</li>
+        </ul>
+    </section>
+
+    <section id="services" class="services">
+        <h2>Layanan</h2>
+        <p>Saya menyediakan layanan berikut:</p>
+        <ul>
+            <li>Konsultasi dan instalasi jaringan komputer</li>
+            <li>Perbaikan dan pemeliharaan perangkat keras</li>
+            <li>Pelatihan dasar komputer dan jaringan</li>
+        </ul>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Kontak</h2>
+        <p>Hubungi saya melalui Instagram:</p>
+        <a href="https://www.instagram.com/rivanza_2206?igsh=MWljejBnZWd6NWNucA==" target="_blank">rivanza_putra</a>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Rivanza Putra Ardiasto. All rights reserved.</p>
+    </footer>
+
+    <script>
+        const hamburger = document.querySelector('.hamburger');
+        const navLinks = document.querySelector('.nav-links');
+
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
